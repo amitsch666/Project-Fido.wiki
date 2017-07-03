@@ -1,4 +1,4 @@
-MongoDB is installed independently of NodeJS/npm installation. For the most up-to-date installation steps, refer to https://docs.mongodb.com/v3.0/tutorial/install-mongodb-on-ubuntu/](https://docs.mongodb.com/v3.0/tutorial/install-mongodb-on-ubuntu/).
+MongoDB is installed independently of NodeJS/npm installation. For the most up-to-date installation steps, refer to [official documentation](https://docs.mongodb.com/v3.0/tutorial/install-mongodb-on-ubuntu/).
 
 # MongoDB Installation
 
