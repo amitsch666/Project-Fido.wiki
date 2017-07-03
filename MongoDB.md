@@ -1,8 +1,6 @@
-# MongoDB
-
 MongoDB is installed independently of NodeJS/npm installation. For the most up-to-date installation steps, refer to https://docs.mongodb.com/v3.0/tutorial/install-mongodb-on-ubuntu/](https://docs.mongodb.com/v3.0/tutorial/install-mongodb-on-ubuntu/).
 
-## MongoDB Installation
+# MongoDB Installation
 
 Following instructions assume the system is running Ubuntu 16.04. The process may or may not be different for other versions/builds.
 
@@ -41,12 +39,12 @@ Following instructions assume the system is running Ubuntu 16.04. The process ma
 6. **Create storage directory**
 
     `mkdir -p ~/data/db`
-## Start the MongoDB Daemon
+# Starting the MongoDB Daemon
 
 Run the `mongod` command as `sudo`
 
 `sudo mongod --config /etc/mongod.conf`
-## Kill MongoDB Daemon
+# Killing the MongoDB Daemon
 
 You might want to kill an already-running daemon if starting one throws an error saying an instance is already running.
 
@@ -58,7 +56,7 @@ You might want to kill an already-running daemon if starting one throws an error
     `sudo kill <mongod process ID>`
 
 
-## Start Mongo Shell
+# Starting Mongo Shell
   Open a second terminal window because the MongoDB daemon is already running in the current one and issue the `mongo` command
 
   `mongo`
