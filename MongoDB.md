@@ -1,6 +1,6 @@
 MongoDB is installed independently of NodeJS/npm installation. For the most up-to-date installation steps, refer to [official documentation](https://docs.mongodb.com/v3.0/tutorial/install-mongodb-on-ubuntu/).
 
-# Table of Contents
+# Sections
 
 [MongoDB Installation](https://github.com/amitsch666/Project-Fido/wiki/MongoDB#mongodb-installation)
 
