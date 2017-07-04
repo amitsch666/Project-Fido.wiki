@@ -8,7 +8,7 @@ MongoDB is installed independently of NodeJS/npm installation. For the most up-t
 
 [Killing the MongoDB Daemon](https://github.com/amitsch666/Project-Fido/wiki/MongoDB#killing-the-mongodb-daemon)
 
-[Starting Mongo Shell](https://github.com/amitsch666/Project-Fido/wiki/MongoDB#starting-mongo-daemon)
+[Starting Mongo Shell](https://github.com/amitsch666/Project-Fido/wiki/MongoDB#starting-mongo-shell)
 
 # MongoDB Installation
 
