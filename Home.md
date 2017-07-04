@@ -8,11 +8,11 @@ Welcome to the Project-Fido wiki!
 
 ## Backend
 
-1. NodeJS
-2. ExpressJS
-3. EJS
+* NodeJS
+* ExpressJS
+* EJS
 
 ## Frontend
 
-1. ReactJS
-2. Redux
+* ReactJS
+* Redux
